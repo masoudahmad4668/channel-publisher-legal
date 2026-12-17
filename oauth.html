@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Authorization code</title></head><body>
+<h1>Authorization complete</h1>
+<p>Copy the code below and give it to Muse to finish setup. It expires quickly and works only once.</p>
+<pre id="code" style="font-size:18px;word-break:break-all"></pre>
+<script>
+var q=new URLSearchParams(location.search);
+document.getElementById('code').textContent=q.get('code')||q.get('error_description')||'No code in URL.';
+</script>
+</body></html>
